@@ -24,6 +24,7 @@
 <a href="https://www.fiverr.com/mm_solution">
   <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" />
 </a>
+&nbsp;
 <a href="https://murtazasarwar.com">
   <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
@@ -41,10 +42,10 @@ const murtaza = {
   studio:      "MM Studio",
   portfolio:   "murtazasarwar.com",
   location:    "UK 🇬🇧",
-  Current Role  "Full Stack Developer at Languvi"
+  currentRole: "Full Stack Developer at Languvi",
   education:   "MSc CS & Technology w/ Business Dev @ Ulster University",
   role:        ["Full-Stack Developer", "Blockchain Developer", "SaaS Builder", "AI Automation"],
-  currentWork: ["Languvi — Translation Platform", "BlockNexus — NFT Marketplace"],
+  currentWork: ["Languvi — Translation Platform", "BlockNexus — NFT Marketplace", "CalcKit — Free UK Calculators"],
   learning:    ["AI/ML Pipelines", "STIR/SHAKEN Telecom Security"],
   openToWork:  true,
 };
@@ -113,7 +114,6 @@ const murtaza = {
 
 ## 📊 GitHub Stats
 
-
 <div align="center">
 
 <img width="60%" src="https://streak-stats.demolab.com?user=murtaza7799&theme=tokyonight&hide_border=true" />
@@ -132,7 +132,7 @@ const murtaza = {
 | 📞 **[Voice Firewall](https://github.com/murtaza7799)** | Node.js · STIR/SHAKEN · Telecom APIs | Telecom fraud prevention — IRSF, Wangiri, CLI Spoofing detection engine |
 | 💊 **[RhinoPay](https://github.com/murtaza7799)** | React · Stripe · Node.js | Payment gateway with multi-currency support and webhook handling |
 | 🚗 **[Auto Spare Parts](https://github.com/murtaza7799)** | Next.js · MongoDB · REST | B2B e-commerce marketplace for automotive parts with seller portal |
-
+| 🧮 **[CalcKit: Free UK Calculators](https://calckit.co.uk)** | React · TypeScript · MDX | Free UK financial calculators for salary, tax, mortgages and business, with guides alongside the tools |
 
 ---
 
@@ -159,7 +159,6 @@ const murtaza = {
 
 </div>
 
-
 ---
 
 ## 🤝 Let's Connect
@@ -181,8 +180,13 @@ const murtaza = {
 <a href="https://twitter.com/__iammurtaza">
   <img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
 </a>
+&nbsp;
 <a href="https://murtazasarwar.com">
   <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://calckit.co.uk">
+  <img src="https://img.shields.io/badge/CalcKit-Free_UK_Calculators-16A34A?style=for-the-badge" alt="CalcKit: free UK calculators" />
 </a>
 
 <br/><br/>
